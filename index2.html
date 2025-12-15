@@ -1,0 +1,1380 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Gems - Luxury Jewelry Experience</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #000000;
+            color: #f5f5f5;
+            overflow-x: hidden;
+        }
+
+        .luxury-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Advanced Glass Morphism */
+        .glass-effect {
+            background: rgba(15, 15, 15, 0.4);
+            backdrop-filter: blur(30px) saturate(180%);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        /* Liquid Gold Gradient */
+        .liquid-gold {
+            background: linear-gradient(135deg, 
+                #ffd700 0%, 
+                #ffed4e 25%, 
+                #d4af37 50%, 
+                #f4c430 75%, 
+                #ffd700 100%);
+            background-size: 400% 400%;
+            animation: liquidFlow 8s ease infinite;
+        }
+
+        @keyframes liquidFlow {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Premium Text Glow */
+        .premium-glow {
+            text-shadow: 
+                0 0 10px rgba(255, 215, 0, 0.5),
+                0 0 20px rgba(255, 215, 0, 0.3),
+                0 0 30px rgba(255, 215, 0, 0.2);
+        }
+
+        /* 3D Card Transform */
+        .card-luxury {
+            transform-style: preserve-3d;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            background: linear-gradient(145deg, rgba(30, 30, 30, 0.9), rgba(10, 10, 10, 0.95));
+            border: 1px solid rgba(255, 215, 0, 0.15);
+            position: relative;
+        }
+
+        .card-luxury::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, #ffd700, transparent, #ffd700);
+            border-radius: inherit;
+            opacity: 0;
+            transition: opacity 0.6s;
+            z-index: -1;
+            filter: blur(10px);
+        }
+
+        .card-luxury:hover {
+            transform: translateY(-20px) rotateX(5deg) rotateY(-5deg) scale(1.02);
+            box-shadow: 
+                0 30px 80px rgba(255, 215, 0, 0.4),
+                0 15px 40px rgba(0, 0, 0, 0.8),
+                inset 0 1px 0 rgba(255, 215, 0, 0.2);
+        }
+
+        .card-luxury:hover::before {
+            opacity: 1;
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            33% { transform: translateY(-20px) rotate(2deg); }
+            66% { transform: translateY(-10px) rotate(-2deg); }
+        }
+
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        /* Diamond Sparkle Effect */
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1) rotate(180deg); }
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #ffd700;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #ffd700;
+            animation: sparkle 2s ease-in-out infinite;
+        }
+
+        /* Luxury Button */
+        .btn-luxury {
+            background: linear-gradient(135deg, #d4af37 0%, #ffd700 50%, #d4af37 100%);
+            background-size: 200% 200%;
+            color: #000;
+            font-weight: 700;
+            padding: 18px 50px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+        }
+
+        .btn-luxury::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+
+        .btn-luxury:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 20px 60px rgba(255, 215, 0, 0.5);
+            background-position: 100% 0;
+        }
+
+        .btn-luxury:hover::before {
+            transform: translateX(100%);
+        }
+
+        .btn-luxury:active {
+            transform: translateY(-1px) scale(1.02);
+        }
+
+        /* Parallax Scroll */
+        .parallax-layer {
+            transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        /* Gradient Orbs */
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            animation: orbFloat 20s ease-in-out infinite;
+        }
+
+        @keyframes orbFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(50px, -50px) scale(1.1); }
+            66% { transform: translate(-30px, 30px) scale(0.9); }
+        }
+
+        /* Premium Header */
+        .header-premium {
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .header-premium.scrolled {
+            background: rgba(0, 0, 0, 0.95);
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.8);
+            border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+        }
+
+        /* Shopping Cart Sidebar */
+        .cart-sidebar {
+            position: fixed;
+            top: 0;
+            left: -450px;
+            width: 450px;
+            height: 100%;
+            background: rgba(10, 10, 10, 0.98);
+            backdrop-filter: blur(40px);
+            border-right: 2px solid rgba(255, 215, 0, 0.2);
+            transition: left 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            z-index: 2000;
+            overflow-y: auto;
+            box-shadow: 10px 0 60px rgba(0, 0, 0, 0.9);
+        }
+
+        .cart-sidebar.open {
+            left: 0;
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(80px) scale(0.95);
+            transition: all 1s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* Product Badge */
+        .product-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 215, 0, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        /* Luxury Divider */
+        .luxury-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ffd700, transparent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .luxury-divider::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, transparent, #fff, transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        /* Modal Animation */
+        @keyframes scale-in {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .animate-scale-in {
+            animation: scale-in 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        /* Price Tag Effect */
+        .price-tag {
+            position: relative;
+            display: inline-block;
+        }
+
+        .price-tag::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #ffd700, #d4af37);
+            transform: scaleX(0);
+            transition: transform 0.4s;
+        }
+
+        .card-luxury:hover .price-tag::after {
+            transform: scaleX(1);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #ffd700, #d4af37);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #ffed4e, #ffd700);
+        }
+
+        /* Hero Title Animation */
+        .hero-title-word {
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(50px) rotateX(-90deg);
+            animation: titleReveal 1s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+        }
+
+        @keyframes titleReveal {
+            to {
+                opacity: 1;
+                transform: translateY(0) rotateX(0);
+            }
+        }
+
+        /* Featured Product Glow */
+        .featured-glow {
+            position: relative;
+        }
+
+        .featured-glow::before {
+            content: '';
+            position: absolute;
+            inset: -50%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.15), transparent 60%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.5; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.1); }
+        }
+
+        /* Magazine Card Hover */
+        .magazine-card {
+            background: linear-gradient(145deg, rgba(25, 25, 25, 0.8), rgba(10, 10, 10, 0.9));
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .magazine-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+            transition: left 0.6s;
+        }
+
+        .magazine-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 30px 80px rgba(255, 215, 0, 0.3);
+            border-color: rgba(255, 215, 0, 0.3);
+        }
+
+        .magazine-card:hover::after {
+            left: 100%;
+        }
+
+        /* Icon Hover Effect */
+        .icon-hover {
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .icon-hover:hover {
+            transform: scale(1.2) rotate(5deg);
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.6));
+        }
+
+        /* Product Image Container */
+        .product-image-container {
+            position: relative;
+            background: radial-gradient(circle at center, rgba(30, 30, 30, 1), rgba(0, 0, 0, 1));
+            overflow: hidden;
+        }
+
+        .product-image-container::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), 
+                rgba(255, 215, 0, 0.15), 
+                transparent 50%);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .product-image-container:hover::before {
+            opacity: 1;
+        }
+
+        /* Loading Animation for Cart */
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .spinner {
+            border: 3px solid rgba(255, 215, 0, 0.2);
+            border-top-color: #ffd700;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        /* 360 Degree Carousel */
+        .carousel-item {
+            position: absolute;
+            transition: transform 1s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .carousel-item img {
+            border: 3px solid rgba(255, 215, 0, 0.3);
+            transition: all 0.5s;
+        }
+
+        .carousel-item img:hover {
+            border-color: rgba(255, 215, 0, 0.8);
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Responsive Enhancements */
+        @media (max-width: 768px) {
+            .cart-sidebar {
+                width: 100%;
+                left: -100%;
+            }
+            
+            .hero-title-word {
+                font-size: 2.5rem;
+            }
+
+            .carousel-item img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+  <!-- <style>@view-transition { navigation: auto; }</style> -->
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="w-full overflow-auto" id="main-wrapper" style="min-height: 100vh;"><!-- Premium Header -->
+   <header class="header-premium fixed top-0 w-full z-50" id="main-header">
+    <div class="container mx-auto px-6 lg:px-12 py-5 flex justify-between items-center">
+     <div class="luxury-font text-4xl font-bold premium-glow tracking-wider" id="brand-logo">
+      ROYAL GEMS
+     </div>
+     <nav class="hidden md:flex gap-10 text-xs uppercase tracking-widest font-semibold"><a href="#collections" class="hover:text-yellow-500 transition-all duration-300 relative group"> کلکسیون‌ها <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-500 group-hover:w-full transition-all duration-300"></span> </a> <a href="#featured" class="hover:text-yellow-500 transition-all duration-300 relative group"> محصول ویژه <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-500 group-hover:w-full transition-all duration-300"></span> </a> <a href="#about" class="hover:text-yellow-500 transition-all duration-300 relative group"> د����باره ما <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-500 group-hover:w-full transition-all duration-300"></span> </a>
+     </nav>
+     <div class="flex items-center gap-6"><button class="icon-hover" aria-label="جستجو">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+       </svg></button> <button id="cart-toggle" class="icon-hover relative" aria-label="سبد خرید">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+       </svg><span id="cart-count" class="absolute -top-2 -right-2 bg-gradient-to-r from-yellow-400 to-yellow-600 text-black text-xs rounded-full w-6 h-6 flex items-center justify-center font-bold shadow-lg">0</span> </button>
+     </div>
+    </div>
+   </header><!-- Article Modal -->
+   <div id="article-modal" class="fixed inset-0 z-[3000] flex items-center justify-center hidden" style="background: rgba(0, 0, 0, 0.95); backdrop-filter: blur(10px);">
+    <div class="relative w-full max-w-4xl mx-6 max-h-[90vh] overflow-y-auto glass-effect rounded-3xl p-10 lg:p-16 animate-scale-in"><button id="modal-close" class="absolute top-6 left-6 icon-hover text-gray-400 hover:text-yellow-500 z-10" aria-label="بستن">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg></button>
+     <article id="modal-content"><!-- Content will be dynamically inserted here -->
+     </article>
+    </div>
+   </div><!-- Shopping Cart Sidebar -->
+   <aside id="cart-sidebar" class="cart-sidebar">
+    <div class="p-8">
+     <div class="flex justify-between items-center mb-8">
+      <h2 class="luxury-font text-3xl premium-glow">سبد خرید</h2><button id="cart-close" class="icon-hover text-gray-400" aria-label="بستن سبد">
+       <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+       </svg></button>
+     </div>
+     <div id="cart-items" class="space-y-5 mb-8">
+      <div class="text-center py-20">
+       <svg class="w-24 h-24 mx-auto mb-6 text-gray-700" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+       </svg>
+       <p class="text-gray-500 text-lg">سبد خرید شما خالی است</p>
+      </div>
+     </div>
+     <div class="border-t border-yellow-900/30 pt-6 space-y-6">
+      <div class="flex justify-between items-center"><span class="text-gray-400 text-lg">جمع کل:</span> <span id="cart-total" class="luxury-font text-3xl premium-glow">0 تومان</span>
+      </div><button class="btn-luxury w-full">تکمیل خرید</button>
+     </div>
+    </div>
+   </aside><!-- Hero Section -->
+   <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="orb w-96 h-96 bg-yellow-600 top-20 left-20" style="animation-delay: 0s;"></div>
+    <div class="orb w-80 h-80 bg-yellow-500 bottom-20 right-20" style="animation-delay: 2s;"></div>
+    <div class="orb w-72 h-72 bg-yellow-400 top-1/2 left-1/2" style="animation-delay: 4s;"></div><!-- Background -->
+    <div class="absolute inset-0 bg-gradient-to-br from-black via-gray-900 to-black"></div><!-- Particles Container -->
+    <canvas id="particles-canvas" class="absolute inset-0 pointer-events-none"></canvas><!-- Hero Content -->
+    <div class="relative z-10 text-center px-6 max-w-6xl reveal" id="hero-content">
+     <h1 class="luxury-font text-6xl md:text-8xl lg:text-9xl font-black mb-8 premium-glow leading-tight" id="hero-title"><span class="hero-title-word" style="animation-delay: 0.1s;">تجربه</span> <span class="hero-title-word" style="animation-delay: 0.3s;"> لوکس</span> <span class="hero-title-word" style="animation-delay: 0.5s;"> واقعی</span></h1>
+     <p class="text-xl md:text-2xl lg:text-3xl mb-12 text-gray-300 font-light tracking-wide max-w-4xl mx-auto leading-relaxed" id="hero-subtitle">��لکسیون جواهرات فوق‌العاده با طرا��ی سه‌بعدی و کیفیت بی‌نظیر</p><button class="btn-luxury liquid-gold" id="cta-button">��شاهده کلکسیون</button>
+    </div><!-- Floating Diamond -->
+    <div class="absolute top-1/4 left-1/4 float-animation">
+     <svg class="w-32 h-32 text-yellow-500 opacity-20" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2L4 9l8 13 8-13-8-7zm0 3.2L16.8 9H7.2L12 5.2z" />
+     </svg>
+    </div>
+   </section>
+   
+      <section class="py-40 px-6 relative overflow-hidden">
+    <div class="container mx-auto max-w-7xl"><!-- Section Header -->
+     <div class="text-center mb-20 reveal">
+      <h2 class="luxury-font text-6xl md:text-7xl font-bold premium-glow mb-6">گالری ۳۶۰ درجه</h2>
+      <div class="luxury-divider w-40 mx-auto mb-6"></div>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">نمایش سه‌بعدی جواهرات از تمام زوایا</p>
+     </div><!-- 3D Carousel Container -->
+     <div class="relative reveal" style="perspective: 1200px; height: 500px;">
+      <div id="carousel-3d" class="absolute left-1/2 top-1/2" style="transform-style: preserve-3d; transform: translateX(-50%) translateY(-50%);"><!-- Carousel Items -->
+       <div class="carousel-item" style="transform: rotateY(0deg) translateZ(450px);"><img src="product-2 - Copy.jpg" alt="گردنبند الماس درخشان" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+       <div  class="carousel-item" style="transform: rotateY(45deg) translateZ(450px);"><img src="product-3 - Copy.jpg" alt="انگشتر زمرد سبز" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در د��ترس نیست'; this.style.display='none';">
+       </div>
+       <div class="carousel-item" style="transform: rotateY(90deg) translateZ(450px);"><img src="product12 - Copy.jpg" alt="دستبند یاقوت آبی" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+       <div class="carousel-item" style="transform: rotateY(135deg) translateZ(450px);"><img src="product-4.jpg" alt="گوشواره آمتیست بنفش" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+       <div class="carousel-item" style="transform: rotateY(180deg) translateZ(450px);"><img src="product5.jpg" alt="تاج سلطنتی طلایی" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+       <div class="carousel-item" style="transform: rotateY(225deg) translateZ(450px);"><img src="product6.jpg" alt="سنجاق فیروزه آبی" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+       <div class="carousel-item" style="transform: rotateY(270deg) translateZ(450px);"><img src="product8.jpg" alt="حلقه ازدواج پلاتینیوم" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+       <img src="product-2 - Copy.jpg" alt="">
+       <div class="carousel-item" style="transform: rotateY(315deg) translateZ(450px);"><img src="product9.jpg" alt="تاج الماس امپراتور" class="w-80 h-80 object-cover rounded-2xl shadow-2xl" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div>
+      </div>
+     </div><!-- Controls -->
+     <div class="flex justify-center gap-6 mt-16"><button id="carousel-prev" class="btn-luxury text-xs py-3 px-8" aria-label="قبلی"> ← قبلی </button> <button id="carousel-pause" class="btn-luxury text-xs py-3 px-8" aria-label="توقف"> ⏸ توقف </button> <button id="carousel-next" class="btn-luxury text-xs py-3 px-8" aria-label="بعدی"> بعدی → </button>
+     </div>
+    </div>
+   </section>
+   
+   
+   <!-- Collections Gallery -->
+   <section class="py-32 px-6 relative" id="collections">
+    <div class="container mx-auto max-w-7xl"><!-- Section Header -->
+     <div class="text-center mb-20 reveal">
+      <h2 class="luxury-font text-6xl md:text-7xl font-bold premium-glow mb-6">کلکسیون‌های ویژه</h2>
+      <div class="luxury-divider w-40 mx-auto mb-6"></div>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">مجموعه‌ای منحصرب���‌فرد از جواهرات دست‌ساز با بالاترین کیفیت</p>
+     </div><!-- Products Grid -->
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"><!-- Product 1 -->
+      <div class="card-luxury rounded-2xl overflow-hidden reveal" style="animation-delay: 0.1s;">
+       <div class="product-image-container h-96 relative group overflow-hidden"><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&amp;q=80" alt="گردنبند الماس رویال" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+        <div class="product-badge text-yellow-400">
+         جدید ✦
+        </div><!-- Sparkles -->
+        <div class="sparkle" style="top: 20%; left: 30%; animation-delay: 0s;"></div>
+        <div class="sparkle" style="top: 40%; right: 25%; animation-delay: 0.5s;"></div>
+        <div class="sparkle" style="bottom: 30%; left: 20%; animation-delay: 1s;"></div>
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-3 premium-glow">گردنبند الماس رویال</h3>
+        <p class="text-gray-400 mb-6 text-sm leading-relaxed">طراحی کلاسیک با ۱�� قیراط الماس برلیان تراش اروپایی با گواهی GIA</p>
+        <div class="flex items-center gap-2 mb-6">
+         <div class="flex text-yellow-500 text-sm">
+          ⭐⭐⭐⭐⭐
+         </div><span class="text-gray-500 text-xs">(۲�� نظر)</span>
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="price-tag"><span class="luxury-font text-3xl text-yellow-500">۵��M</span> <span class="text-gray-500 text-sm mr-2">تومان</span>
+         </div><button class="add-to-cart btn-luxury text-xs py-3 px-8" data-name="گردنبند ا��ماس رویال" data-price="58000000"> افزودن </button>
+        </div>
+       </div>
+      </div><!-- Product 2 -->
+      <div class="card-luxury rounded-2xl overflow-hidden reveal" style="animation-delay: 0.2s;">
+       <div class="product-image-container h-96 relative group overflow-hidden"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&amp;q=80" alt="انگشتر زمرد امپریال" class="w-full h-full object-cover transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-700" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+        <div class="product-badge text-green-400">
+         پرفروش ★
+        </div>
+        <div class="sparkle" style="top: 25%; right: 30%; animation-delay: 0.2s;"></div>
+        <div class="sparkle" style="bottom: 35%; left: 25%; animation-delay: 0.7s;"></div>
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-3 premium-glow">انگشتر زمرد امپریال</h3>
+        <p class="text-gray-400 mb-6 text-sm leading-relaxed">زمرد ۸ قیراط کلمبیایی خالص با حلقه پلاتینیوم دست‌��از</p>
+        <div class="flex items-center gap-2 mb-6">
+         <div class="flex text-yellow-500 text-sm">
+          ⭐⭐⭐⭐⭐
+         </div><span class="text-gray-500 text-xs">(۳۸ نظر)</span>
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="price-tag"><span class="luxury-font text-3xl text-yellow-500">۷۵M</span> <span class="text-gray-500 text-sm mr-2">تومان</span>
+         </div><button class="add-to-cart btn-luxury text-xs py-3 px-8" data-name="انگشتر زمرد امپریال" data-price="75000000"> افزودن </button>
+        </div>
+       </div>
+      </div><!-- Product 3 -->
+      <div class="card-luxury rounded-2xl overflow-hidden reveal" style="animation-delay: 0.3s;">
+       <div class="product-image-container h-96 relative group overflow-hidden"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=800&amp;q=80" alt="دستبند یاقوت کبود" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+        <div class="product-badge text-blue-400">
+         ویژه ◆
+        </div>
+        <div class="sparkle" style="top: 30%; left: 35%; animation-delay: 0.4s;"></div>
+        <div class="sparkle" style="bottom: 25%; right: 30%; animation-delay: 0.9s;"></div>
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-3 premium-glow">دستبند یاقوت کبود</h3>
+        <p class="text-gray-400 mb-6 text-sm leading-relaxed">۱۲ عدد یاقوت کشمیری AAA با زنجیر طلای سفید ۱۸ عیار</p>
+        <div class="flex items-center gap-2 mb-6">
+         <div class="flex text-yellow-500 text-sm">
+          ⭐⭐⭐⭐⭐
+         </div><span class="text-gray-500 text-xs">(۴۱ نظر)</span>
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="price-tag"><span class="luxury-font text-3xl text-yellow-500">۶۲M</span> <span class="text-gray-500 text-sm mr-2">تومان</span>
+         </div><button class="add-to-cart btn-luxury text-xs py-3 px-8" data-name="دستبند یاقوت کبود" data-price="62000000"> افزودن </button>
+        </div>
+       </div>
+      </div><!-- Product 4 -->
+      <div class="card-luxury rounded-2xl overflow-hidden reveal" style="animation-delay: 0.4s;">
+       <div class="product-image-container h-96 relative group overflow-hidden"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&amp;q=80" alt="گوشواره آمتیست" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+        <div class="product-badge text-purple-400">
+         ��وکس ���
+        </div>
+        <div class="sparkle" style="top: 20%; right: 35%; animation-delay: 0.6s;"></div>
+        <div class="sparkle" style="bottom: 30%; left: 40%; animation-delay: 1.1s;"></div>
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-3 premium-glow">گوشواره آمتیست</h3>
+        <p class="text-gray-400 mb-6 text-sm leading-relaxed">آمتیست ۱۰ قیراط برزیلی با قاب طلای زرد ۲۴ ع��ار ایتالیایی</p>
+        <div class="flex items-center gap-2 mb-6">
+         <div class="flex text-yellow-500 text-sm">
+          ⭐⭐⭐⭐⭐
+         </div><span class="text-gray-500 text-xs">(۱۹ نظر)</span>
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="price-tag"><span class="luxury-font text-3xl text-yellow-500">��۳M</span> <span class="text-gray-500 text-sm mr-2">تومان</span>
+         </div><button class="add-to-cart btn-luxury text-xs py-3 px-8" data-name="گوشواره آمتیست" data-price="43000000"> افزودن </button>
+        </div>
+       </div>
+      </div><!-- Product 5 -->
+      <div class="card-luxury rounded-2xl overflow-hidden reveal" style="animation-delay: 0.5s;">
+       <div class="product-image-container h-96 relative group overflow-hidden"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&amp;q=80" alt="تاج یاقوت سرخ" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+        <div class="product-badge text-red-400">
+         سلطنتی ♛
+        </div>
+        <div class="sparkle" style="top: 25%; left: 30%; animation-delay: 0.8s;"></div>
+        <div class="sparkle" style="bottom: 35%; right: 35%; animation-delay: 1.3s;"></div>
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-3 premium-glow">تاج یاقوت سرخ</h3>
+        <p class="text-gray-400 mb-6 text-sm leading-relaxed">تاج طلای خالص با ۵ یاقوت برمه‌ای کمیاب و ۵۰ الماس</p>
+        <div class="flex items-center gap-2 mb-6">
+         <div class="flex text-yellow-500 text-sm">
+          ⭐⭐⭐⭐⭐
+         </div><span class="text-gray-500 text-xs">(۸ نظر)</span>
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="price-tag"><span class="luxury-font text-3xl text-yellow-500">۱۹۵M</span> <span class="text-gray-500 text-sm mr-2">تومان</span>
+         </div><button class="add-to-cart btn-luxury text-xs py-3 px-8" data-name="تاج یاقوت سرخ" data-price="195000000"> افزودن </button>
+        </div>
+       </div>
+      </div><!-- Product 6 -->
+      <div class="card-luxury rounded-2xl overflow-hidden reveal" style="animation-delay: 0.6s;">
+       <div class="product-image-container h-96 relative group overflow-hidden"><img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=800&amp;q=80" alt="سنجاق فیروزه" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+        <div class="product-badge text-cyan-400">
+         کلکسیون ✧
+        </div>
+        <div class="sparkle" style="top: 30%; right: 25%; animation-delay: 1s;"></div>
+        <div class="sparkle" style="bottom: 25%; left: 30%; animation-delay: 1.5s;"></div>
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-3 premium-glow">سنجاق فیروزه</h3>
+        <p class="text-gray-400 mb-6 text-sm leading-relaxed">فیروزه نیشابوری AAA با قاب طلای دست‌ساز اصفهان</p>
+        <div class="flex items-center gap-2 mb-6">
+         <div class="flex text-yellow-500 text-sm">
+          ⭐⭐⭐⭐⭐
+         </div><span class="text-gray-500 text-xs">(۳�� نظر)</span>
+        </div>
+        <div class="flex justify-between items-center">
+         <div class="price-tag"><span class="luxury-font text-3xl text-yellow-500">۳۸M</span> <span class="text-gray-500 text-sm mr-2">تومان</span>
+         </div><button class="add-to-cart btn-luxury text-xs py-3 px-8" data-name="سنجاق فیروزه" data-price="38000000"> افزو��ن </button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Featured Product -->
+   <section class="py-40 px-6 relative overflow-hidden" id="featured">
+    <div class="container mx-auto max-w-6xl">
+     <div class="featured-glow glass-effect rounded-3xl overflow-hidden p-12 lg:p-16">
+      <div class="grid lg:grid-cols-2 gap-12 items-center"><!-- 3D Product Display -->
+       <div class="relative h-96 lg:h-[500px] flex items-center justify-center reveal">
+        <div class="absolute inset-0 bg-gradient-radial from-yellow-900/20 to-transparent"></div><img src="product11 - Copy.jpg" alt="تاج الماس امپراتور" class="w-full h-full object-contain float-animation" onerror="this.src=''; this.alt='تصویر در دسترس نیست'; this.style.display='none';">
+       </div><!-- Product Details -->
+       <div class="reveal">
+        <div class="inline-block px-4 py-2 bg-yellow-500/10 rounded-full mb-6"><span class="text-yellow-500 text-sm font-bold uppercase tracking-wider">محصول ویژه</span>
+        </div>
+        <h2 class="luxury-font text-5xl lg:text-6xl font-bold premium-glow mb-6 leading-tight" id="featured-title">تاج الماس امپراتور</h2>
+        <p class="text-gray-300 text-lg lg:text-xl mb-8 leading-relaxed" id="featured-desc">یک شاهکار بی‌نظیر با ۲۵۰ قیراط الماس برلیان و طراحی دست‌ساز توسط استادکاران ��رتر جهان</p>
+        <div class="flex items-baseline gap-4 mb-10"><span class="luxury-font text-5xl text-yellow-500 premium-glow">۹۸۵M</span> <span class="text-gray-400 text-xl">تومان</span>
+        </div><button class="btn-luxury liquid-gold">رزرو ویژه</button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- 360 Rotating Gallery -->
+<!-- Magazine Articles -->
+   <section class="py-32 px-6 relative" id="about">
+    <div class="container mx-auto max-w-7xl"><!-- Section Header -->
+     <div class="text-center mb-20 reveal">
+      <h2 class="luxury-font text-6xl md:text-7xl font-bold premium-glow mb-6">داستان‌های ما</h2>
+      <div class="luxury-divider w-40 mx-auto mb-6"></div>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">سفری به دنیای هنر و زیبایی جواهرسازی</p>
+     </div><!-- Articles Grid -->
+     <div class="grid md:grid-cols-3 gap-10"><!-- Article 1 -->
+      <div class="magazine-card rounded-2xl overflow-hidden reveal" style="animation-delay: 0.1s;">
+       <div class="h-72 bg-gradient-to-br from-yellow-900/20 to-gray-900 flex items-center justify-center">
+     <img src="product-2 - Copy.jpg" style="width: 100%; height: 100%;" alt="">
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-4 premium-glow">هنر صیقل الماس</h3>
+        <p class="text-gray-400 leading-relaxed mb-4">سفری به دنیای تکنیک‌های پیشرفته صیقل و برش الماس ��ه هر قطعه را به یک اثر هنری تبدیل می‌کند</p><a href="#" class="text-yellow-500 text-sm font-semibold hover:text-yellow-400 transition-colors inline-flex items-center gap-2"> ادامه مطلب 
+         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+         </svg></a>
+       </div>
+      </div><!-- Article 2 -->
+      <div class="magazine-card rounded-2xl overflow-hidden reveal" style="animation-delay: 0.2s;">
+       <div class="h-72 bg-gradient-to-br from-yellow-900/20 to-gray-900 flex items-center justify-center">
+        <img src="product-3 - Copy.jpg" style="width: 100%; height: 100%;" alt="">
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-4 premium-glow">میراث طلای خالص</h3>
+        <p class="text-gray-400 leading-relaxed mb-4">تاریخچه استفاده از طلا در جواهرسازی سلطنتی و چگونگی حفظ خلوص آن در طول قرن‌ها</p><a href="#" class="text-yellow-500 text-sm font-semibold hover:text-yellow-400 transition-colors inline-flex items-center gap-2"> ادامه مط��ب 
+         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+         </svg></a>
+       </div>
+      </div><!-- Article 3 -->
+      <div class="magazine-card rounded-2xl overflow-hidden reveal" style="animation-delay: 0.3s;">
+       <div class="h-72 bg-gradient-to-br from-yellow-900/20 to-gray-900 flex items-center justify-center">
+        <img src="product11 - Copy.jpg" style="width: 100%; height: 100%;" alt="">
+       </div>
+       <div class="p-8">
+        <h3 class="luxury-font text-3xl mb-4 premium-glow">کلکسیون محدود</h3>
+        <p class="text-gray-400 leading-relaxed mb-4">آشنایی با جدیدتر��ن طراحی‌های انحصاری که تنها برای مشتریان ویژه ما تولید می‌شود</p><a href="#" class="text-yellow-500 text-sm font-semibold hover:text-yellow-400 transition-colors inline-flex items-center gap-2"> ادامه مطلب 
+         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+         </svg></a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Premium Footer -->
+   <footer class="py-20 px-6 border-t border-yellow-900/20 relative">
+    <div class="container mx-auto max-w-7xl">
+     <div class="grid md:grid-cols-4 gap-12 mb-16"><!-- Brand -->
+      <div>
+       <h3 class="luxury-font text-4xl premium-glow mb-6">ROYAL GEMS</h3>
+       <p class="text-gray-500 leading-relaxed">تجربه لوکس واقعی در دنیای جواهرات با بیش از ۵۰ سال سابقه</p>
+      </div><!-- Quick Links -->
+      <div>
+       <h4 class="font-bold mb-6 text-yellow-500 uppercase tracking-wider text-sm">دسترسی سریع</h4>
+       <ul class="space-y-3 text-gray-400">
+        <li><a href="#collections" class="hover:text-yellow-500 transition-colors">کلکسیون‌ها</a></li>
+        <li><a href="#featured" class="hover:text-yellow-500 transition-colors">��حصول ویژه</a></li>
+        <li><a href="#about" class="hover:text-yellow-500 transition-colors">درباره ما</a></li>
+       </ul>
+      </div><!-- Customer Service -->
+      <div>
+       <h4 class="font-bold mb-6 text-yellow-500 uppercase tracking-wider text-sm">خدمات مشتریان</h4>
+       <ul class="space-y-3 text-gray-400">
+        <li><a href="#" class="hover:text-yellow-500 transition-colors">تماس با ما</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition-colors">شر��یط و قوانین</a></li>
+        <li><a href="#" class="hover:text-yellow-500 transition-colors">حریم خصوصی</a></li>
+       </ul>
+      </div><!-- Social Media -->
+      <div>
+       <h4 class="font-bold mb-6 text-yellow-500 uppercase tracking-wider text-sm">شبکه‌های اجتماعی</h4>
+       <div class="flex gap-4"><a href="#" class="w-12 h-12 glass-effect rounded-full flex items-center justify-center icon-hover" aria-label="Instagram">
+         <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+         </svg></a>
+       </div>
+      </div>
+     </div>
+     <div class="luxury-divider w-full mb-8"></div>
+     <div class="text-center text-gray-500">
+      <p>© 2024 Royal Gems. ��مامی حقوق محفوظ است.</p>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+        // Article Modal Management
+        const articles = {
+            1: {
+                title: 'هنر صیقل الماس',
+                content: `
+                    <h1 class="luxury-font text-5xl font-bold premium-glow mb-8">هنر صیقل الماس</h1>
+                    
+                    <div class="prose prose-invert prose-lg max-w-none">
+                        <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                            الماس، این سنگ گرانبها که از اعماق زمین به دست می‌آید، تنها با هنر صیقل و برش حرفه‌ای است که به یک جواهر درخشان تبدیل می‌شود. این فرآیند پیچیده نیازمند دانش عمیق، مهارت فوق‌العاده و صبر بی‌نهایت است.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">تاریخچه صیقل الماس</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            هنر صیقل الماس قرن‌هاست که به نسل‌های مختلف منتقل شده است. اولین تکنیک‌های برش الماس در قرن چهاردهم میلادی در اروپا ابداع شد، اما تکنیک‌های مدرن امروزی نتیجه صدها سال تحقیق و تجربه است.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">تکنیک برلیان کات</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            برش برلیان که محبوب‌ترین نوع برش الماس است، دارای ۵۸ وجه است که به گونه‌ای طراحی شده که حداکثر نور را به داخل الماس هدایت کرده و آن را به بیرون منعکس می‌کند. این کار باعث درخشش بی‌نظیر الماس می‌شود.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">فرآیند صیقل</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            فرآیند صیقل الماس شامل چندین مرحله است:
+                        </p>
+                        <ul class="list-disc list-inside text-gray-300 space-y-3 mb-6 mr-6">
+                            <li>برنامه‌ریزی: تعیین بهترین شکل برش با توجه به ساختار الماس خام</li>
+                            <li>شکاف‌دهی: جداسازی الماس به قطعات کوچکتر در صورت نیاز</li>
+                            <li>برش اولیه: ایجاد شکل کلی الماس</li>
+                            <li>صیقل نهایی: ایجاد وجوه دقیق و درخشان</li>
+                            <li>بازرسی: ارزیابی کیفیت و دقت کار</li>
+                        </ul>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">معیارهای کیفیت</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            کیفیت صیقل الماس بر اساس چهار معیار اصلی (4C) ارزیابی می‌شود: وزن (Carat)، رنگ (Color)، خلوص (Clarity) و برش (Cut). برش که مستقیماً تحت تأثیر مهارت صیقل‌کار است، مهم‌ترین عامل در تعیین زیبایی و ارزش الماس محسوب می‌شود.
+                        </p>
+
+                        <div class="glass-effect p-8 rounded-2xl mt-12 border-r-4 border-yellow-500">
+                            <p class="text-yellow-500 italic text-lg">
+                                "در Royal Gems، تمامی الماس‌های ما توسط استادکاران با بیش از ۳۰ سال تجربه صیقل داده می‌شوند و هر قطعه دارای گواهی‌نامه بین‌المللی GIA است."
+                            </p>
+                        </div>
+                    </div>
+                `
+            },
+            2: {
+                title: 'میراث طلای خالص',
+                content: `
+                    <h1 class="luxury-font text-5xl font-bold premium-glow mb-8">میراث طلای خالص</h1>
+                    
+                    <div class="prose prose-invert prose-lg max-w-none">
+                        <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                            طلا از دیرباز نماد قدرت، ثروت و زیبایی بوده است. استفاده از این فلز گرانبها در جواهرسازی سلطنتی تاریخچه‌ای طولانی دارد که به هزاران سال پیش باز می‌گردد.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">طلا در تمدن‌های باستانی</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            قدیمی‌ترین جواهرات طلا در تمدن‌های مصر باستان، بین‌النهرین و سومر کشف شده‌اند. فراعنه مصر با جواهرات طلای خالص به خاک سپرده می‌شدند، زیرا اعتقاد داشتند این فلز گرانبها آنها را در زندگی پس از مرگ همراهی می‌کند.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">عیارهای مختلف طلا</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            طلا به صورت خالص بسیار نرم است، بنابراین برای استفاده در جواهرسازی با فلزات دیگر ترکیب می‌شود:
+                        </p>
+                        <ul class="list-disc list-inside text-gray-300 space-y-3 mb-6 mr-6">
+                            <li><strong>طلای ۲۴ عیار:</strong> ۹۹.۹٪ خالص، بسیار نرم و برای زیورآلات روزمره مناسب نیست</li>
+                            <li><strong>طلای ۱۸ عیار:</strong> ۷۵٪ خالص، بهترین ترکیب زیبایی و استحکام</li>
+                            <li><strong>طلای ۱۴ عیار:</strong> ۵۸.۳٪ خالص، مقاوم‌تر برای استفاده روزانه</li>
+                        </ul>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">انواع رنگ‌های طلا</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            با افزودن فلزات مختلف به طلا، رنگ‌های متنوعی قابل دستیابی است:
+                        </p>
+                        <ul class="list-disc list-inside text-gray-300 space-y-3 mb-6 mr-6">
+                            <li><strong>طلای زرد:</strong> رنگ کلاسیک و سنتی، با افزودن نقره و مس</li>
+                            <li><strong>طلای سفید:</strong> با افزودن پالادیوم یا نیکل، جایگزین پلاتینیوم</li>
+                            <li><strong>طلای رز:</strong> با افزودن مس بیشتر، رنگی رمانتیک و مدرن</li>
+                        </ul>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">حفظ خلوص طلا</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            در Royal Gems، تمامی محصولات طلای ما دارای علامت عیار رسمی هستند و با تکنیک‌های پیشرفته آزمایشگاهی مورد آزمایش قرار می‌گیرند تا خلوص آنها تضمین شود. ما از روش‌های غیرمخرب مانند طیف‌سنجی XRF برای تأیید عیار استفاده می‌کنیم.
+                        </p>
+
+                        <div class="glass-effect p-8 rounded-2xl mt-12 border-r-4 border-yellow-500">
+                            <p class="text-yellow-500 italic text-lg">
+                                "هر قطعه طلای Royal Gems با ضمانت مادام‌العمر عرضه می‌شود و شما می‌توانید در هر زمان خلوص آن را در آزمایشگاه‌های معتبر بررسی کنید."
+                            </p>
+                        </div>
+                    </div>
+                `
+            },
+            3: {
+                title: 'کلکسیون محدود',
+                content: `
+                    <h1 class="luxury-font text-5xl font-bold premium-glow mb-8">کلکسیون محدود</h1>
+                    
+                    <div class="prose prose-invert prose-lg max-w-none">
+                        <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                            کلکسیون‌های محدود Royal Gems نمونه‌هایی منحصر به فرد از هنر جواهرسازی هستند که تنها برای مشتریان ویژه ما طراحی و تولید می‌شوند. هر قطعه داستان خود را دارد.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">فلسفه کلکسیون‌های محدود</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            ما معتقدیم که جواهرات واقعی باید منحصربه‌فرد باشند. به همین دلیل، هر کلکسیون محدود ما حداکثر شامل ۱۰ قطعه است که هرکدام شماره‌گذاری و ثبت می‌شوند. این رویکرد تضمین می‌کند که شما مالک یک اثر هنری کاملاً منحصربه‌فرد هستید.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">فرآیند طراحی</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            هر کلکسیون محدود طی فرآیندی چند ماهه طراحی و ساخته می‌شود:
+                        </p>
+                        <ul class="list-disc list-inside text-gray-300 space-y-3 mb-6 mr-6">
+                            <li><strong>الهام:</strong> طراحان ما از هنر، معماری، طبیعت و فرهنگ‌های مختلف الهام می‌گیرند</li>
+                            <li><strong>طراحی اولیه:</strong> ایجاد طرح‌های دستی و مدل‌های سه‌بعدی دیجیتال</li>
+                            <li><strong>انتخاب سنگ:</strong> جستجوی سنگ‌های گرانبهای کمیاب با کیفیت AAA</li>
+                            <li><strong>ساخت پروتوتایپ:</strong> تولید نمونه اولیه برای بررسی دقیق</li>
+                            <li><strong>تولید نهایی:</strong> ساخت تعداد محدود با بالاترین کیفیت</li>
+                        </ul>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">کلکسیون سلطنتی ۲۰۲۴</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            جدیدترین کلکسیون ما با نام "میراث امپراتوری" الهام‌گرفته از جواهرات خاندان‌های سلطنتی اروپایی قرن هجدهم است. این کلکسیون شامل ۵ قطعه است که هرکدام با بیش از ۵۰۰ ساعت کار دستی ساخته شده‌اند.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">ارزش سرمایه‌گذاری</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            کلکسیون‌های محدود Royal Gems تنها زیورآلات زیبا نیستند، بلکه سرمایه‌گذاری‌های ارزشمند هستند. به دلیل تعداد بسیار محدود و کیفیت بی‌نظیر، ارزش این قطعات معمولاً در طول زمان افزایش می‌یابد. برخی از کلکسیون‌های قبلی ما تا ۳۰۰٪ افزایش ارزش داشته‌اند.
+                        </p>
+
+                        <h2 class="luxury-font text-3xl font-bold text-yellow-500 mt-12 mb-6">چگونه عضو باشگاه VIP شویم؟</h2>
+                        <p class="text-gray-300 leading-relaxed mb-6">
+                            اعضای باشگاه VIP ما اولین کسانی هستند که از رونمایی کلکسیون‌های جدید مطلع می‌شوند و امکان رزرو قبل از عرضه عمومی را دارند. برای عضویت، می‌توانید با ما تماس بگیرید یا از طریق فروشگاه‌های ما اقدام کنید.
+                        </p>
+
+                        <div class="glass-effect p-8 rounded-2xl mt-12 border-r-4 border-yellow-500">
+                            <p class="text-yellow-500 italic text-lg">
+                                "کلکسیون محدود فصل پاییز ۲۰۲۴ به زودی رونمایی می‌شود. اعضای VIP از هم‌اکنون می‌توانند برای بازدید اختصاصی ثبت‌نام کنند."
+                            </p>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        function openArticleModal(articleId) {
+            const modal = document.getElementById('article-modal');
+            const modalContent = document.getElementById('modal-content');
+            const article = articles[articleId];
+
+            if (article) {
+                modalContent.innerHTML = article.content;
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeArticleModal() {
+            const modal = document.getElementById('article-modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Article Link Listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.article-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const articleId = this.getAttribute('data-article');
+                    openArticleModal(articleId);
+                });
+            });
+
+            const modalCloseBtn = document.getElementById('modal-close');
+            if (modalCloseBtn) {
+                modalCloseBtn.addEventListener('click', closeArticleModal);
+            }
+
+            const modal = document.getElementById('article-modal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        closeArticleModal();
+                    }
+                });
+            }
+        });
+
+        // Configuration
+        const defaultConfig = {
+            brand_name: 'ROYAL GEMS',
+            hero_title: 'تجربه لوکس واقعی',
+            hero_subtitle: 'کلکسیون جواهرات فوق‌العاده با طراحی سه‌بعدی و کیفیت بی‌نظیر',
+            cta_button: 'مشاهده کلکسیون',
+            featured_title: 'تاج الماس امپراتور',
+            featured_desc: 'یک شاهکار بی‌نظیر با ۲۵۰ قیراط الماس برلیان و طراحی دست‌ساز توسط استادکاران برتر جهان',
+            background_color: '#000000',
+            surface_color: '#1a1a1a',
+            text_color: '#f5f5f5',
+            primary_action_color: '#ffd700',
+            secondary_action_color: '#d4af37'
+        };
+
+        // Shopping Cart Management
+        let cartItems = [];
+        
+        function updateCart() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+            
+            if (cartItems.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="text-center py-20">
+                        <svg class="w-24 h-24 mx-auto mb-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                        <p class="text-gray-500 text-lg">سبد خرید شما خال�� است</p>
+                    </div>
+                `;
+                cartCount.textContent = '0';
+                cartTotal.textContent = '0 تومان';
+            } else {
+                cartItemsContainer.innerHTML = cartItems.map((item, index) => `
+                    <div class="glass-effect p-5 rounded-xl flex gap-4 items-center">
+                        <div class="flex-1">
+                            <h4 class="font-bold mb-2 text-lg">${item.name}</h4>
+                            <p class="text-yellow-500 font-semibold">${(item.price / 1000000).toFixed(0)}M تومان</p>
+                        </div>
+                        <button class="remove-item icon-hover text-red-500" data-index="${index}" aria-label="حذف محصول">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+                `).join('');
+                
+                cartCount.textContent = cartItems.length.toString();
+                
+                const total = cartItems.reduce((sum, item) => sum + item.price, 0);
+                cartTotal.textContent = `${(total / 1000000).toFixed(0)}M تومان`;
+                
+                // Reattach remove button listeners
+                document.querySelectorAll('.remove-item').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const index = parseInt(this.getAttribute('data-index'));
+                        cartItems.splice(index, 1);
+                        updateCart();
+                    });
+                });
+            }
+        }
+
+        // Cart Toggle
+        document.getElementById('cart-toggle').addEventListener('click', () => {
+            document.getElementById('cart-sidebar').classList.add('open');
+        });
+
+        document.getElementById('cart-close').addEventListener('click', () => {
+            document.getElementById('cart-sidebar').classList.remove('open');
+        });
+
+        // Add to Cart
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const name = this.getAttribute('data-name');
+                const price = parseInt(this.getAttribute('data-price'));
+                
+                cartItems.push({ name, price });
+                updateCart();
+                
+                document.getElementById('cart-sidebar').classList.add('open');
+                
+                const originalText = this.innerHTML;
+                this.innerHTML = '✓ اضافه شد';
+                this.disabled = true;
+                
+                setTimeout(() => {
+                    this.innerHTML = originalText;
+                    this.disabled = false;
+                }, 2000);
+            });
+        });
+
+        // Scroll Reveal
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        function checkReveal() {
+            revealElements.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                const elementBottom = el.getBoundingClientRect().bottom;
+                
+                if (elementTop < window.innerHeight * 0.85 && elementBottom > 0) {
+                    el.classList.add('active');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkReveal);
+        checkReveal();
+
+        // Header Scroll Effect
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Particles Animation
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        
+        function resizeCanvas() {
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+        }
+        
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        
+        const particles = [];
+        const particleCount = 80;
+        
+        for (let i = 0; i < particleCount; i++) {
+            particles.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                radius: Math.random() * 2.5 + 0.5,
+                dx: (Math.random() - 0.5) * 0.8,
+                dy: (Math.random() - 0.5) * 0.8,
+                opacity: Math.random() * 0.6 + 0.2
+            });
+        }
+        
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            particles.forEach(particle => {
+                ctx.beginPath();
+                ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 215, 0, ${particle.opacity})`;
+                ctx.shadowBlur = 10;
+                ctx.shadowColor = 'rgba(255, 215, 0, 0.5)';
+                ctx.fill();
+                
+                particle.x += particle.dx;
+                particle.y += particle.dy;
+                
+                if (particle.x < 0 || particle.x > canvas.width) particle.dx *= -1;
+                if (particle.y < 0 || particle.y > canvas.height) particle.dy *= -1;
+            });
+            
+            requestAnimationFrame(animateParticles);
+        }
+        
+        animateParticles();
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Mouse Move Effect for Product Cards
+        document.querySelectorAll('.product-image-container').forEach(container => {
+            container.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = ((e.clientX - rect.left) / rect.width) * 100;
+                const y = ((e.clientY - rect.top) / rect.height) * 100;
+                this.style.setProperty('--mouse-x', `${x}%`);
+                this.style.setProperty('--mouse-y', `${y}%`);
+            });
+        });
+
+        // 360 Degree Carousel
+        let carouselAngle = 0;
+        let carouselRotating = true;
+        let carouselInterval;
+
+        function rotateCarousel() {
+            const carousel = document.getElementById('carousel-3d');
+            if (carousel) {
+                carouselAngle -= 0.5;
+                carousel.style.transform = `translateX(-50%) translateY(-50%) rotateY(${carouselAngle}deg)`;
+            }
+        }
+
+        function startCarousel() {
+            if (!carouselInterval) {
+                carouselInterval = setInterval(rotateCarousel, 30);
+                carouselRotating = true;
+                const pauseBtn = document.getElementById('carousel-pause');
+                if (pauseBtn) pauseBtn.innerHTML = '��� توقف';
+            }
+        }
+
+        function pauseCarousel() {
+            if (carouselInterval) {
+                clearInterval(carouselInterval);
+                carouselInterval = null;
+                carouselRotating = false;
+                const pauseBtn = document.getElementById('carousel-pause');
+                if (pauseBtn) pauseBtn.innerHTML = '▶ ادامه';
+            }
+        }
+
+        function nextCarousel() {
+            carouselAngle -= 45;
+            const carousel = document.getElementById('carousel-3d');
+            if (carousel) {
+                carousel.style.transform = `translateX(-50%) translateY(-50%) rotateY(${carouselAngle}deg)`;
+            }
+        }
+
+        function prevCarousel() {
+            carouselAngle += 45;
+            const carousel = document.getElementById('carousel-3d');
+            if (carousel) {
+                carousel.style.transform = `translateX(-50%) translateY(-50%) rotateY(${carouselAngle}deg)`;
+            }
+        }
+
+        // Carousel Controls
+        document.addEventListener('DOMContentLoaded', () => {
+            startCarousel();
+
+            const pauseBtn = document.getElementById('carousel-pause');
+            if (pauseBtn) {
+                pauseBtn.addEventListener('click', () => {
+                    if (carouselRotating) {
+                        pauseCarousel();
+                    } else {
+                        startCarousel();
+                    }
+                });
+            }
+
+            const nextBtn = document.getElementById('carousel-next');
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    pauseCarousel();
+                    nextCarousel();
+                });
+            }
+
+            const prevBtn = document.getElementById('carousel-prev');
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    pauseCarousel();
+                    prevCarousel();
+                });
+            }
+        });
+
+        // Element SDK Implementation
+        async function onConfigChange(config) {
+            const brandLogo = document.getElementById('brand-logo');
+            const heroTitle = document.getElementById('hero-title');
+            const heroSubtitle = document.getElementById('hero-subtitle');
+            const ctaButton = document.getElementById('cta-button');
+            const featuredTitle = document.getElementById('featured-title');
+            const featuredDesc = document.getElementById('featured-desc');
+
+            if (brandLogo) brandLogo.textContent = config.brand_name || defaultConfig.brand_name;
+            
+            if (heroTitle) {
+                const titleWords = (config.hero_title || defaultConfig.hero_title).split(' ');
+                heroTitle.innerHTML = titleWords.map((word, i) => 
+                    `<span class="hero-title-word" style="animation-delay: ${(i * 2 + 1) * 0.1}s;">${word}</span>`
+                ).join(' ');
+            }
+            
+            if (heroSubtitle) heroSubtitle.textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+            if (ctaButton) ctaButton.textContent = config.cta_button || defaultConfig.cta_button;
+            if (featuredTitle) featuredTitle.textContent = config.featured_title || defaultConfig.featured_title;
+            if (featuredDesc) featuredDesc.textContent = config.featured_desc || defaultConfig.featured_desc;
+
+            // Apply Colors
+            document.body.style.background = config.background_color || defaultConfig.background_color;
+            document.body.style.color = config.text_color || defaultConfig.text_color;
+
+            const style = document.createElement('style');
+            style.textContent = `
+                .card-luxury {
+                    background: linear-gradient(145deg, ${config.surface_color || defaultConfig.surface_color}, ${config.background_color || defaultConfig.background_color});
+                }
+                .btn-luxury {
+                    background: linear-gradient(135deg, ${config.secondary_action_color || defaultConfig.secondary_action_color}, ${config.primary_action_color || defaultConfig.primary_action_color}, ${config.secondary_action_color || defaultConfig.secondary_action_color});
+                }
+            `;
+            document.head.appendChild(style);
+        }
+
+        // Initialize Element SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig: defaultConfig,
+                onConfigChange: onConfigChange,
+                mapToCapabilities: (config) => ({
+                    recolorables: [
+                        {
+                            get: () => config.background_color || defaultConfig.background_color,
+                            set: (v) => {
+                                window.elementSdk.config.background_color = v;
+                                window.elementSdk.setConfig({ background_color: v });
+                            }
+                        },
+                        {
+                            get: () => config.surface_color || defaultConfig.surface_color,
+                            set: (v) => {
+                                window.elementSdk.config.surface_color = v;
+                                window.elementSdk.setConfig({ surface_color: v });
+                            }
+                        },
+                        {
+                            get: () => config.text_color || defaultConfig.text_color,
+                            set: (v) => {
+                                window.elementSdk.config.text_color = v;
+                                window.elementSdk.setConfig({ text_color: v });
+                            }
+                        },
+                        {
+                            get: () => config.primary_action_color || defaultConfig.primary_action_color,
+                            set: (v) => {
+                                window.elementSdk.config.primary_action_color = v;
+                                window.elementSdk.setConfig({ primary_action_color: v });
+                            }
+                        },
+                        {
+                            get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+                            set: (v) => {
+                                window.elementSdk.config.secondary_action_color = v;
+                                window.elementSdk.setConfig({ secondary_action_color: v });
+                            }
+                        }
+                    ],
+                    borderables: [],
+                    fontEditable: undefined,
+                    fontSizeable: undefined
+                }),
+                mapToEditPanelValues: (config) => new Map([
+                    ['brand_name', config.brand_name || defaultConfig.brand_name],
+                    ['hero_title', config.hero_title || defaultConfig.hero_title],
+                    ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+                    ['cta_button', config.cta_button || defaultConfig.cta_button],
+                    ['featured_title', config.featured_title || defaultConfig.featured_title],
+                    ['featured_desc', config.featured_desc || defaultConfig.featured_desc]
+                ])
+            });
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ac432b3953bf471',t:'MTc2NTQ0Nzg4OC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
